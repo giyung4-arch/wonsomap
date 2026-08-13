@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b68">
+  <meta name="description" content="원소지도는 주기율표, 원소 특징, 전자배치, 화학 용어와 두 원소의 관계를 정돈해 보여 주는 한국어 화학 정보 도구입니다.">
+  <meta name="keywords" content="주기율표, 원소, 원소 비교, 화학, 원자번호, 전자배치, 이온화에너지, 화학 개념">
+  <link rel="canonical" href="https://wonsomap.pages.dev/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="원소지도">
+  <meta property="og:title" content="원소지도 | 원소를 외우는 표가 아니라, 화학 개념을 연결하는 지도">
+  <meta property="og:description" content="원소 정보와 두 원소의 관계를 조건·예외와 함께 확인합니다.">
+  <meta property="og:url" content="https://wonsomap.pages.dev/">
+  <meta name="twitter:card" content="summary">
+  <title>원소지도 | 주기율표·원소 비교·화학 개념</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"원소지도","alternateName":"Wonso Map","url":"https://wonsomap.pages.dev/","inLanguage":"ko","description":"원소·주기율표·화학 용어와 두 원소의 관계를 연결해 제공하는 한국어 화학 정보 도구"}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="원소지도 홈">
+        <span class="brand-mark">원</span><span>원소지도<small>WONSO MAP</small></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">☰</button>
+      <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+        <a href="#periodic-table">원소표</a>
+        <a href="#concepts">개념 사전</a>
+        <a href="learn.html">개념 안내</a>
+        <a href="features.html">기능 소개</a>
+        <a href="about.html">사이트 소개</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--tint period-table-section" id="periodic-table" aria-labelledby="table-title">
+      <div class="shell">
+        <div class="tool-intro">
+          <div class="section-title">
+            <p class="eyebrow">PERIODIC TABLE</p>
+            <h1 id="table-title">주기율표</h1>
+          </div>
+          <p class="data-status" id="data-status" aria-live="polite">데이터 검토 상태 확인 중</p>
+        </div>
+        <div class="table-tool">
+          <div class="tool-controls">
+            <label class="sr-only" for="element-search">원소 검색</label>
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+              <input id="element-search" type="search" autocomplete="off" placeholder="예: 산소, O, oxygen, 8, 나트륨, 소듐">
+            </div>
+            <div class="quick-elements" aria-label="자주 찾는 원소">
+              <span>자주 찾는 원소</span>
+              <button type="button" data-quick-element="H">H 수소</button><button type="button" data-quick-element="C">C 탄소</button><button type="button" data-quick-element="O">O 산소</button><button type="button" data-quick-element="Na">Na 나트륨</button><button type="button" data-quick-element="Cl">Cl 염소</button><button type="button" data-quick-element="Ca">Ca 칼슘</button><button type="button" data-quick-element="Fe">Fe 철</button>
+            </div>
+            <div class="filter-row filter-row--primary" aria-label="원소 큰 분류">
+              <button class="filter-button is-active" type="button" data-element-filter="all">전체</button>
+              <button class="filter-button" type="button" data-element-filter="metal" data-tooltip="금속은 주기율표의 왼쪽과 가운데에 주로 있습니다. 1족·2족 금속, d-블록 위치의 많은 원소, 란타넘족과 악티늄족이 여기에 포함됩니다.">금속</button>
+              <button class="filter-button" type="button" data-element-filter="metalloid" data-tooltip="준금속은 금속과 비금속의 중간 성질을 보이는 것으로 분류하는 원소입니다. 목록은 분류 기준에 따라 조금 달라질 수 있습니다.">준금속</button>
+              <button class="filter-button" type="button" data-element-filter="nonmetal" data-tooltip="비금속에는 수소, 탄소, 질소, 산소와 함께 할로젠·비활성 기체가 포함됩니다.">비금속</button>
+            </div>
+            <div class="filter-row filter-row--secondary" aria-label="원소 세부 분류">
+              <span>세부</span>
+              <button class="filter-button" type="button" data-element-filter="alkali" data-tooltip="수소를 제외한 1족 금속, 즉 알칼리 금속입니다. 최외각 전자 1개를 잃어 +1 이온이 되는 경향이 있습니다.">1족 금속 · 알칼리</button>
+              <button class="filter-button" type="button" data-element-filter="alkaline" data-tooltip="2족 금속, 즉 알칼리 토금속입니다. 최외각 전자 2개를 잃어 +2 이온이 되는 경향이 있습니다.">2족 금속 · 알칼리 토금속</button>
+              <button class="filter-button" type="button" data-element-filter="halogen" data-tooltip="17족 비금속입니다. 전자 1개를 얻어 −1 이온이 되는 경우가 많습니다.">할로젠</button>
+              <button class="filter-button" type="button" data-element-filter="lanthanide" data-tooltip="57~71번 원소입니다. 금속에 속하며 표 아래에 따로 배열합니다.">란타넘족</button>
+              <button class="filter-button" type="button" data-element-filter="actinide" data-tooltip="89~103번 원소입니다. 금속에 속하며 표 아래에 따로 배열합니다.">악티늄족</button>
+            </div>
+            <p class="filter-note" id="filter-note" hidden aria-live="polite"></p>
+            <p class="result-meta" id="element-result-meta" aria-live="polite"></p>
+          </div>
+          <div class="periodic-stage">
+            <div class="trend-controls" aria-label="주기율표 변화 보기">
+              <p>변화 보기</p>
+              <button type="button" data-trend="effective"><b>유효 핵전하</b><span>화살표로 보기</span></button>
+              <button type="button" data-trend="radius"><b>원자 반지름</b><span>화살표로 보기</span></button>
+            </div>
+            <section class="trend-panel" id="trend-panel" hidden aria-live="polite"></section>
+            <div class="periodic-wrap">
+              <div class="periodic-grid" id="periodic-grid" aria-label="원소 주기율표. 위쪽 숫자는 족, 왼쪽 숫자는 주기입니다."></div>
+              <ul class="legend" aria-label="원소 큰 분류 범례">
+                <li><i style="background:#deedf6"></i>금속</li><li><i style="background:#eee8f7"></i>준금속</li><li><i style="background:#e3f2e9"></i>비금속</li><li><i style="background:#e8edf1"></i>분류 보류</li>
+              </ul>
+            </div>
+          </div>
+          <div class="detail-panel" id="element-detail" hidden aria-live="polite"></div>
+          <section class="compare-panel" id="element-compare" hidden aria-live="polite"></section>
+          <section class="exploration-history" id="exploration-history" aria-label="탐색 기록"></section>
+        </div>
+        <p class="small muted">분류 색은 표를 읽기 위한 보조 구분입니다. 수소의 위치, 3족의 구성, 초중원소의 성질처럼 자료 해석에 주의가 필요한 항목은 <a href="sources.html">출처·검증 기준</a>에서 확인할 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section confusable-section" id="confusable-pairs" aria-labelledby="confusable-title">
+      <div class="shell">
+        <div class="section-title"><p class="eyebrow">구분해서 보기</p><h2 id="confusable-title">헷갈림 짝</h2><p class="lead">비슷해 보이는 두 말을 나란히 놓고, 어디까지 같은 말인지와 적용 조건을 구분합니다.</p></div>
+        <div class="confusable-list" id="confusable-list" aria-label="헷갈리기 쉬운 화학 개념 쌍"></div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="concepts" aria-labelledby="concept-title">
+      <div class="shell">
+        <div class="section-title"><p class="eyebrow">용어</p><h2 id="concept-title">개념 사전</h2><p class="lead">용어를 누르면 자세한 설명이 열립니다. 밑줄이 있는 말에는 잠시 마우스를 올려 간단한 뜻을 볼 수 있습니다.</p></div>
+        <div class="glossary-layout">
+          <div>
+            <label class="sr-only" for="glossary-search">개념 검색</label>
+            <div class="search-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><input id="glossary-search" type="search" placeholder="개념 검색: 원자 번호, 이온, 전기 음성도"></div>
+            <div class="glossary-list" id="glossary-list" aria-label="화학 개념 목록"></div>
+            <nav class="glossary-pagination" id="glossary-pagination" aria-label="개념 사전 페이지"></nav>
+          </div>
+          <aside class="glossary-detail" id="glossary-detail" tabindex="-1" aria-label="선택한 개념 요약"></aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-grid">
+      <div><a class="brand" href="index.html"><span class="brand-mark">원</span><span>원소지도<small>WONSO MAP</small></span></a><p>원소와 화학 용어를 정돈해 보여 줍니다.</p><p class="small">정보 확인용 도구이며, 실험·의학·안전 지침이 아닙니다.</p></div>
+      <div><h2>보기</h2><ul><li><a href="#periodic-table">주기율표</a></li><li><a href="#concepts">개념 사전</a></li><li><a href="learn.html">개념 안내</a></li><li><a href="features.html">기능 소개</a></li></ul></div>
+      <div><h2>신뢰와 기준</h2><ul><li><a href="sources.html">출처·검증 기준</a></li><li><a href="about.html">사이트 소개</a></li><li><a href="terms.html">이용 안내</a></li><li><a href="contact.html">오류 제보·문의</a></li></ul></div>
+      <div><h2>개인정보</h2><ul><li><a href="privacy.html">개인정보처리방침</a></li><li><a href="contact.html">문의</a></li></ul></div>
+    </div>
+    <div class="shell footer-bottom"><p>© 2026 원소지도. 교육용 정보는 출처와 검토 기준을 함께 공개합니다.</p><p>마지막 기본 데이터 검토: 2026-08-13</p></div>
+  </footer>
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/periodic-data.js"></script>
+  <script src="assets/js/glossary-data.js"></script>
+  <script src="assets/js/relationship-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
