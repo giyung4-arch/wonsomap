@@ -130,7 +130,7 @@ h3 { font-size: 1.16rem; }
 .element-number { color: #52718d; font-size: .66rem; font-variant-numeric: tabular-nums; line-height: 1; }
 .element-symbol { margin: 4px 0 0; font-size: 1.4rem; font-weight: 900; letter-spacing: -.05em; line-height: 1; }
 .element-name { display: block; overflow: hidden; max-width: 100%; margin-top: 5px; color: #385a75; font-size: .66rem; font-weight: 800; line-height: 1.12; letter-spacing: -.055em; white-space: nowrap; text-overflow: clip; }
-.element--metal { background: #deedf6; }.element--metalloid { background: #eee8f7; }.element--nonmetal { background: #e3f2e9; }.element--unknown { background: #e8edf1; }
+.element--metal { background: #fce2b8; }.element--metalloid { background: #e6dcfa; }.element--nonmetal { background: #cbeee3; }.element--unknown { background: #e8edf1; }
 .series-toggle { display: grid; align-content: center; justify-items: center; min-width: 0; padding: 5px 3px; border: 1px dashed #9eb5c7; border-radius: 6px; color: #3e617d; background: #f5f9fb; font: inherit; text-align: center; line-height: 1.2; cursor: pointer; }
 .series-toggle span { font-size: .62rem; font-weight: 800; }
 .series-toggle strong { margin-top: 3px; font-size: .66rem; letter-spacing: -.04em; }

@@ -11,7 +11,7 @@
     .replaceAll("'", "&#039;");
 
   const categoryColor = {
-    metal: "#deedf6", metalloid: "#eee8f7", nonmetal: "#e3f2e9", unknown: "#e8edf1"
+    metal: "#fce2b8", metalloid: "#e6dcfa", nonmetal: "#cbeee3", unknown: "#e8edf1"
   };
   const relatedExampleTypes = Object.freeze({
     compound: "화합물", element: "원소 물질", gas: "기체", device: "기기", mineral: "광물", ion: "이온", material: "재료"
